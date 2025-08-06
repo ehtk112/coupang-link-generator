@@ -1,0 +1,1 @@
+# coupang-link-generator
